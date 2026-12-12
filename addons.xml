@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <addons>
-<addon id="plugin.video.xtreamclient" name="Xtream Client" version="4.6.1" provider-name="Usuario">
+<addon id="plugin.video.xtreamclient" name="Xtream Client" version="4.6.2" provider-name="Usuario">
   <requires>
     <import addon="xbmc.python" version="3.0.0"/>
   </requires>
@@ -19,12 +19,12 @@
     </assets>
   </extension>
 </addon>
-<addon id="repository.mitv" name="Repositorio MiTV" version="1.0.0" provider-name="diazjesux">
+<addon id="repository.mitv" name="Repositorio MiTV" version="1.0.1" provider-name="diazjesux">
     <extension point="xbmc.addon.repository" name="Repositorio MiTV">
         <dir>
-            <info compressed="false">https://raw.githubusercontent.com/diazjesux/KODO/main/addons.xml</info>
-            <checksum>https://raw.githubusercontent.com/diazjesux/KODO/main/addons.xml.md5</checksum>
-            <datadir zip="true">https://raw.githubusercontent.com/diazjesux/KODO/main/zips/</datadir>
+            <info compressed="false">https://raw.githubusercontent.com/diazjesux/KODO/refs/heads/main/addons.xml</info>
+            <checksum>https://raw.githubusercontent.com/diazjesux/KODO/refs/heads/main/addons.xml.md5</checksum>
+            <datadir zip="true">https://raw.githubusercontent.com/diazjesux/KODO/refs/heads/main/zips/</datadir>
             <hashes>false</hashes>
         </dir>
     </extension>
